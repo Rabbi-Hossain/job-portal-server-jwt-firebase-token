@@ -6,7 +6,7 @@ const cookieParser = require('cookie-parser')
 const jwt = require('jsonwebtoken')
 const port = process.env.PORT || 3000
 
-// middleware
+// must be middleware use
 app.use(cors({
     origin: ['http://localhost:5173'],
     credentials: true
